@@ -1,4 +1,3 @@
-.env
 .static
 *.pyc
 .build
@@ -7,7 +6,6 @@
 .tox
 .venv*
 .coverage
-.vscode
 cookbook/_articles/chatgpt/subtitles/
 avatars/
 build
@@ -24,3 +22,4 @@ node_modules/
 docs/_build/**
 npm-debug.log
 geckodriver.log
+config.bat
